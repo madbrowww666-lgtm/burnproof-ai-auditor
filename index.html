@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BURNPROOF — the AI bill auditor that refuses to guess</title>
+<link rel="stylesheet" href="styles.css"></head><body>
+<header>
+  <div class="brand">🔥 BURN<span>PROOF</span></div>
+  <div class="tag">Paste your agent code. In 4 seconds we find every paid AI call with no budget guard —
+  then simulate <b>10,000 runaway nights</b> and show the exact hour your card dies.</div>
+  <div class="badges"><span>Nebius AI Builder Hackathon</span><span>Token Factory · Nemotron</span>
+  <span id="modeBadge">MODE: DETERMINISTIC (no key — scores are machine-computed, never model-invented)</span></div>
+</header>
+
+<section class="examples">
+  <button data-ex="runaway">▶ Example: runaway agent</button>
+  <button data-ex="mixed">▶ Example: mixed production code</button>
+  <button data-ex="safe">▶ Example: guarded code</button>
+  <button data-ex="nopaid">▶ Example: no paid call (we refuse)</button>
+  <label class="upload">⇪ Upload file <input type="file" id="fileIn" hidden></label>
+</section>
+
+<main>
+  <section class="panel editor-panel">
+    <h2>1 · Your code <small>(never leaves this browser in the demo)</small></h2>
+    <div class="editor-wrap"><pre id="heat"></pre><textarea id="code" spellcheck="false"
+      placeholder="Paste the file that actually calls the model…"></textarea></div>
+    <button id="scanBtn" class="big">🔍 SCAN FOR BURN RISK</button>
+    <div id="verdict" class="verdict idle">Awaiting code. We refuse to guess — no paid call, no verdict.</div>
+    <div id="guards" class="guards"></div>
+    <div id="findings"></div>
+  </section>
+
+  <section class="panel">
+    <h2>2 · The Furnace <small>10,000 simulated runaway nights, seeded &amp; reproducible</small></h2>
+    <div class="sliders">
+      <label>Runaway calls / minute <b id="vCpm">30</b><input type="range" id="cpm" min="1" max="240" value="30"></label>
+      <label>Cost / call $ <b id="vCost">0.02</b><input type="range" id="cost" min="1" max="200" value="2"></label>
+      <label>Hours before a human notices <b id="vHours">9</b><input type="range" id="hours" min="1" max="72" value="9"></label>
+      <label>Card limit $ <b id="vCard">500</b><input type="range" id="card" min="50" max="5000" step="50" value="500"></label>
+      <label class="toggle"><input type="checkbox" id="guarded"> BurnProof guardrails ON ($25/day cap)</label>
+    </div>
+    <canvas id="furnaceChart" width="860" height="300"></canvas>
+    <div id="furnaceStats" class="stats"></div>
+    <p class="note">Prices are labelled examples you control with the sliders — BurnProof never invents a live price.
+    With a Nebius key, Token Factory + Tavily ground the model price; the simulation math stays deterministic.</p>
+  </section>
+
+  <section class="panel">
+    <h2>3 · Patch Forge <small>guardrail code for your stack, then we re-scan it in front of you</small></h2>
+    <button id="forgeBtn" class="big">⚒ FORGE GUARDRAIL PATCH</button>
+    <div id="patchMeta" class="stats"></div>
+    <pre id="patch" class="patch">Scan first, then forge. The patch adds: daily budget cap + circuit breaker,
+max iterations, max agent depth, semaphore, retry backoff+jitter with ceiling,
+timeout+abort, idempotency cache. Re-scan proves the risk drop — and honestly
+shows what remains until you wrap the original call.</pre>
+    <button id="copyPatch">⧉ Copy patch</button>
+  </section>
+</main>
+<footer>BURNPROOF · deterministic scanner + Monte Carlo furnace + patch forge ·
+Nebius Token Factory (Nemotron) explains, never scores · MIT</footer>
+<script src="core.js"></script><script src="app.js"></script></body></html>
