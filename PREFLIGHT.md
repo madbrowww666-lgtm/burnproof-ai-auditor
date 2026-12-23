@@ -27,15 +27,15 @@ LUAR_DEV_LOG:     (path log uji di data LUAR jendela dev/tuning; N/A hanya untuk
 LUAR_DEV_TIRUAN:  (skor tiruan di data luar dev)
 LUAR_DEV_FINAL:   (skor final di data luar dev; harus mengalahkan LUAR_DEV_TIRUAN)
 LUAR_DEV_TOP5:    (khusus LIVE: skor bot peringkat 1-5 yang diunduh, diuji di data luar dev yang sama — ambil yang ke-5 terbaik; N/A kalau tidak bisa diunduh)
-RUBRIK_REVIEW:    (path file rubrik; tiap kriteria ditulis "Nama: N/10")
+RUBRIK_REVIEW: ~/workspace/devpost-baru-20261223/burnproof/RUBRIK_REVIEW.md
 BUKTI_VISUAL:     (path screenshot/video hasil yang dilihat)
 
 ## PLATFORM DEVPOST — hanya untuk entri Devpost (gerbang: preflight.sh <folder> build|submit --platform devpost)
 PLAN: ~/workspace/devpost-baru-20261223/burnproof/PLAN.md
-DEMO_URL:         (tautan demo live / Try-it-out; gerbang submit memverifikasi HTTP 200)
+DEMO_URL: https://madbrowww666-lgtm.github.io/burnproof-ai-auditor/
 VIDEO_URL:        (tautan video demo YouTube; gerbang submit memverifikasi status PUBLIK via oEmbed)
-AUDIT_KLAIM:      (path AUDIT_KLAIM.md; wajib memuat baris "KLAIM_PALSU: 0")
-SIKLUS:           (jumlah siklus finalisasi terpakai; wajib ≤ 3)
+AUDIT_KLAIM: ~/workspace/devpost-baru-20261223/burnproof/AUDIT_KLAIM.md
+SIKLUS: 1
 (RUBRIK_REVIEW di atas dipakai juga: 5 kriteria Devpost — Teknis, Desain, Dampak, Inovasi, Presentasi — semua ≥ 8/10)
 
 ## PLATFORM KAGGLE — hanya untuk entri Kaggle (gerbang: preflight.sh <folder> build|submit --platform kaggle)
@@ -45,7 +45,7 @@ EKSPERIMEN_LOG:   (path log eksperimen terukur: skor CV/LB riil per siklus)
 SUMBER_SKOR:      LB_RIIL (wajib; skor sintetis tidak diterima gerbang submit)
 SKOR_BASELINE:    (skor baseline/starter komunitas resmi)
 SKOR_AKHIR:       (skor LB riil terbaik; wajib > SKOR_BASELINE untuk final submit)
-SIKLUS:           (jumlah siklus eksperimen terpakai; wajib ≤ 10)
+SIKLUS: 1
 AUDIT_LEAKAGE:    (path AUDIT_LEAKAGE.md; wajib memuat baris "LEAKAGE: 0")
 
 ## BLOCKER
